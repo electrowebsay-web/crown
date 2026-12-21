@@ -1,0 +1,6 @@
+{
+  "name": "The Crown — Twin Towers 3D",
+  "description": "Interactive high-detail 3D architectural model of The Crown twin towers with stepped garden terraces, rooftop pool deck, textured trees, and day-to-night lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
